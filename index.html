@@ -1,55 +1,264 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bacter.io · bacterias en guerra</title>
-  <meta name="theme-color" content="#000000">
-  <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Bacter.io · Bacteria at war</title>
+  <meta name="description" content="Be a jelly bacterium in a Petri dish. Eat, level up, evolve 12 times through 36 strains, beat 8 antibody mini-bosses and two final bosses. Free on iPhone and Android.">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://llcaballeroll.github.io/bacterio_web/">
+  <link rel="alternate" hreflang="en" href="https://llcaballeroll.github.io/bacterio_web/">
+  <link rel="alternate" hreflang="es" href="https://llcaballeroll.github.io/bacterio_web/es/">
+  <link rel="alternate" hreflang="x-default" href="https://llcaballeroll.github.io/bacterio_web/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bacter.io">
+  <meta property="og:title" content="Bacter.io · Bacteria at war">
+  <meta property="og:description" content="Eat, evolve 12 times and take on the immune system. A jelly .io battle game for iPhone and Android.">
+  <meta property="og:url" content="https://llcaballeroll.github.io/bacterio_web/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://llcaballeroll.github.io/bacterio_web/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" as="image" href="assets/img/shots/en-game-1400.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Bacter.io",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "GameApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Luis Angel Caballero Jardón" },
+    "image": "https://llcaballeroll.github.io/bacterio_web/assets/img/icon-512.png"
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <header class="global-nav">
-    <nav class="container nav-inner" aria-label="Principal">
-      <a href="index.html" class="logo">
-        <img src="assets/img/favicon.png" alt="" width="26" height="26">
-        <span>Bacter.io</span>
-      </a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <nav class="wrap nav-inner" aria-label="Main">
+      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="28" height="28">Bacter.io</a>
       <div class="nav-links">
-        <a href="privacy.html">Privacidad</a>
+        <a href="#evolve">Evolve</a>
+        <a href="#bosses">Bosses</a>
+        <a href="#legend">Legend strains</a>
+        <a href="support.html">Support</a>
+        <a href="es/" hreflang="es" lang="es">Español</a>
       </div>
+      <a class="btn" href="#get" data-smart-download>Get the game</a>
     </nav>
   </header>
-  <main>
-    <section class="tile black hero">
-      <div class="container">
-        <img src="assets/img/logo.png" alt="Bacter.io" style="max-width:min(560px,90vw);height:auto">
-        <p class="eyebrow">Juego gratis para iPhone y Android</p>
-        <h1 class="display-hero">Come. Evoluciona. Domina la placa.</h1>
-        <p class="lead">Bacterias de gelatina que pelean en una placa de Petri. Evoluciona 12 veces entre 24 formas, vence a los anticuerpos y enfrenta a Alfa y Delta.</p>
-        <p class="fine">Muy pronto en App Store y Google Play.</p>
-        <p>
-          <img src="assets/img/01_gotita.png" alt="Gotita" height="120">
-          <img src="assets/img/12_medusa.png" alt="Medusa" height="120">
-          <img src="assets/img/22_estafilo.png" alt="Estafilo" height="120">
-          <img src="assets/img/24_virion.png" alt="Virión Rey" height="120">
-        </p>
+
+  <main id="main">
+    <!-- Héroe -->
+    <section class="tile dark glow" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="logo" src="assets/img/logo.webp" alt="" width="920" height="277">
+        <h1 id="hero-title" class="display reveal">Small. Squishy.<br>Hungry for war.</h1>
+        <p class="lead reveal">You're a jelly bacterium in a Petri dish. Eat, grow and evolve before the other strains, and the immune system, get you first.</p>
+        <div class="btn-row reveal">
+          <a class="btn" href="#get">Download free</a>
+          <a class="btn ghost" href="#evolve">Learn more</a>
+        </div>
+      </div>
+      <div class="stage land">
+        <img class="screen land" src="assets/img/shots/en-game-1400.webp" srcset="assets/img/shots/en-game-760.webp 760w, assets/img/shots/en-game-1400.webp 1400w" sizes="(max-width: 920px) 92vw, 880px" alt="A battle in the Petri dish: jelly bacteria shooting from their tentacles and antennae" width="1400" height="645" fetchpriority="high">
+      </div>
+      <div class="wrap pad-b"></div>
+    </section>
+
+    <!-- Cómo se juega -->
+    <section class="tile alt" aria-labelledby="play-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">How to play</p>
+        <h2 id="play-title" class="headline reveal">Two thumbs.<br>One tiny empire.</h2>
+        <ol class="steps reveal">
+          <li><strong>Swim and aim.</strong> <span>Left thumb to move, right thumb to aim. Your strain fires on its own while you aim.</span></li>
+          <li><strong>Eat and level up.</strong> <span>Glucose, amino acids, lipids and rare plasmids. Every level gives you a point to spend.</span></li>
+          <li><strong>Upgrade six stats.</strong> <span>Membrane, regeneration, toxin, fire rate, range and flagellum. Build it your way.</span></li>
+          <li><strong>Evolve.</strong> <span>At key levels you choose your next shape. Each one shoots and moves differently.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Evolución -->
+    <section id="evolve" class="tile" aria-labelledby="evolve-title">
+      <div class="wrap">
+        <p class="eyebrow">12 stages · 36 strains</p>
+        <h2 id="evolve-title" class="headline reveal">Every shape fights<br>its own way.</h2>
+        <p class="lead reveal">Every creature is drawn by code, with faces that blink, frown and panic. And shots come out of their own limbs: tentacles, pincers, antennae and spikes.</p>
+      </div>
+      <div class="critters reveal" role="list">
+        <figure role="listitem"><img src="assets/img/cepas/gotita.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Droplet</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/bacilo.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Bacillus</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/diplococo.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Diplococcus</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/girasol.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Sunflower</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/medusa.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Jellyfish</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/estrella.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Star</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/trisquel.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Triskelion</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/fago.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Phage</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/estafilo.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Staph</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/virion.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Virion King</figcaption></figure>
+      </div>
+      <div class="wrap">
+        <ul class="uses reveal">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg></span><strong>Easy to aim</strong><span>Single-barrel shapes and multi-limb shots that meet where you aim.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span><strong>Hard to master</strong><span>Spinning blades, curved boomerangs and shots in four directions.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg></span><strong>One ability each</strong><span>Dash, drill, burst, shield, swarm, heal, ray and more.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21c-4 0-7-3-7-7 0-5 7-11 7-11s7 6 7 11c0 4-3 7-7 7z"/></svg></span><strong>Real jelly</strong><span>Soft bodies that wobble, dent when hit and bounce when they're born.</span></li>
+        </ul>
+      </div>
+      <div class="stage land">
+        <img class="screen land" src="assets/img/shots/en-evolve-1400.webp" srcset="assets/img/shots/en-evolve-760.webp 760w, assets/img/shots/en-evolve-1400.webp 1400w" sizes="(max-width: 920px) 92vw, 880px" alt="Choosing the next evolution between three strains" width="1400" height="645" loading="lazy">
+      </div>
+      <div class="wrap pad-b"></div>
+    </section>
+
+    <!-- Jefes -->
+    <section id="bosses" class="tile dark danger" aria-labelledby="bosses-title">
+      <div class="wrap">
+        <p class="eyebrow">The immune system</p>
+        <h2 id="bosses-title" class="headline reveal">Then the antibodies<br>show up.</h2>
+        <p class="lead reveal">Eight antibody mini-bosses, each with its own attack. Max everything out and something huge arrives: Alpha. Beat it, and Delta follows.</p>
+      </div>
+      <div class="critters reveal" role="list">
+        <figure role="listitem"><img src="assets/img/cepas/igg.webp" alt="" width="360" height="360" loading="lazy"><figcaption>IgG charges</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/iga.webp" alt="" width="360" height="360" loading="lazy"><figcaption>IgA spirals</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/igm.webp" alt="" width="360" height="360" loading="lazy"><figcaption>IgM rings</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/ige.webp" alt="" width="360" height="360" loading="lazy"><figcaption>IgE homes in</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/igw.webp" alt="" width="360" height="360" loading="lazy"><figcaption>IgW snipes</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/igt.webp" alt="" width="360" height="360" loading="lazy"><figcaption>IgT calls backup</figcaption></figure>
+      </div>
+      <div class="critters big reveal" role="list">
+        <figure role="listitem"><img src="assets/img/cepas/alfa.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Alpha</figcaption></figure>
+        <figure role="listitem"><img src="assets/img/cepas/delta.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Delta</figcaption></figure>
+      </div>
+      <div class="wrap">
+        <p class="lead reveal">Defeat Delta and the <strong>Pandemic</strong> begins: every rival strain mutates to the max and the game keeps going, harder than ever.</p>
+      </div>
+      <div class="stage land">
+        <img class="screen land" src="assets/img/shots/en-boss-1400.webp" srcset="assets/img/shots/en-boss-760.webp 760w, assets/img/shots/en-boss-1400.webp 1400w" sizes="(max-width: 920px) 92vw, 880px" alt="Fighting the final boss Alpha" width="1400" height="645" loading="lazy">
+      </div>
+      <div class="wrap pad-b"></div>
+    </section>
+
+    <!-- Cifras -->
+    <section class="tile dark" aria-labelledby="facts-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">At a glance</p>
+        <h2 id="facts-title" class="headline reveal">A whole war<br>under the microscope.</h2>
+        <div class="facts reveal">
+          <div><b>36</b><span>strains to play</span></div>
+          <div><b>12</b><span>evolutions per game</span></div>
+          <div><b>8</b><span>antibody mini-bosses</span></div>
+          <div><b>45</b><span>levels to max out</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leyenda -->
+    <section id="legend" class="tile alt" aria-labelledby="legend-title">
+      <div class="wrap">
+        <p class="eyebrow">Legend strains</p>
+        <h2 id="legend-title" class="headline reveal">A third path<br><span class="grad">at every stage.</span></h2>
+        <p class="lead reveal">Each stage has a golden Legend strain: a bit stronger, with a halo and a style of its own. Unlock them with DNA you earn by playing.</p>
+      </div>
+      <div class="critters reveal" role="list">
+        <figure class="legend" role="listitem"><img src="assets/img/cepas/cometa.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Comet</figcaption></figure>
+        <figure class="legend" role="listitem"><img src="assets/img/cepas/cangrejo.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Crab</figcaption></figure>
+        <figure class="legend" role="listitem"><img src="assets/img/cepas/pulpo.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Octopus</figcaption></figure>
+        <figure class="legend" role="listitem"><img src="assets/img/cepas/dragon.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Dragon</figcaption></figure>
+        <figure class="legend" role="listitem"><img src="assets/img/cepas/escorpion.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Scorpion</figcaption></figure>
+        <figure class="legend" role="listitem"><img src="assets/img/cepas/fenix.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Phoenix</figcaption></figure>
+        <figure class="legend" role="listitem"><img src="assets/img/cepas/kraken.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Kraken</figcaption></figure>
+        <figure class="legend" role="listitem"><img src="assets/img/cepas/leviatan.webp" alt="" width="360" height="360" loading="lazy"><figcaption>Leviathan</figcaption></figure>
+      </div>
+      <div class="wrap">
+        <ul class="uses reveal">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></span><strong>Daily reward</strong><span>A 7-day streak that grows every day you come back.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="4"/></svg></span><strong>Daily missions</strong><span>Three new goals every day, paid in DNA.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><strong>Try before you buy</strong><span>Test a locked Legend for one game by watching an optional video.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></span><strong>Colors too</strong><span>Optional color finishes that work on every shape.</span></li>
+        </ul>
+      </div>
+      <div class="stage land">
+        <img class="screen land" src="assets/img/shots/en-shop-1400.webp" srcset="assets/img/shots/en-shop-760.webp 760w, assets/img/shots/en-shop-1400.webp 1400w" sizes="(max-width: 920px) 92vw, 880px" alt="The shop with the twelve Legend strains" width="1400" height="645" loading="lazy">
+      </div>
+      <div class="wrap pad-b">
+        <p class="note">Bacter.io is free to play. It shows ads (never while you're playing) and offers optional in-app purchases: DNA packs, a starter pack, the Legend pack and Remove Ads. Prices are shown in the app in your local currency.</p>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="tile" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 id="gallery-title" class="headline">Take a closer look.</h2>
+      </div>
+      <div class="gallery">
+        <div class="gallery-track" tabindex="0" role="group" aria-label="Screenshots, scroll sideways">
+          <figure><img class="screen land" src="assets/img/shots/en-game-760.webp" alt="" width="760" height="350" loading="lazy"><figcaption>Battle in the Petri dish</figcaption></figure>
+          <figure><img class="screen land" src="assets/img/shots/en-evolve-760.webp" alt="" width="760" height="350" loading="lazy"><figcaption>Choose your evolution</figcaption></figure>
+          <figure><img class="screen land" src="assets/img/shots/en-boss-760.webp" alt="" width="760" height="350" loading="lazy"><figcaption>The final boss</figcaption></figure>
+          <figure><img class="screen land" src="assets/img/shots/en-shop-760.webp" alt="" width="760" height="350" loading="lazy"><figcaption>Legend strains</figcaption></figure>
+          <figure><img class="screen land" src="assets/img/shots/en-home-760.webp" alt="" width="760" height="350" loading="lazy"><figcaption>Your strain</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacidad -->
+    <section class="tile alt" aria-labelledby="privacy-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">Privacy</p>
+        <h2 id="privacy-title" class="headline reveal">Your progress<br>stays on your phone.</h2>
+        <ul class="privacy-points reveal">
+          <li><strong>No account.</strong> No sign-up, no name, email or phone number.</li>
+          <li><strong>Saved on the device.</strong> Your strain, records, DNA and unlocks live only on your phone.</li>
+          <li><strong>No ads in battle.</strong> Ads only appear on the home and game-over screens, or when you choose to watch one.</li>
+          <li><strong>You decide.</strong> Ad consent and tracking can be changed at any time in Settings.</li>
+        </ul>
+        <p style="margin-top:24px"><a href="privacy.html">Read the privacy policy</a></p>
+      </div>
+    </section>
+
+    <!-- Descargar -->
+    <section id="get" class="tile dark glow" aria-labelledby="get-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">iPhone · Android</p>
+        <h2 id="get-title" class="headline reveal">Your strain is<br>about to be born.</h2>
+        <p class="lead reveal">Free to download, no sign-up, played in landscape.</p>
+        <div class="btn-row reveal">
+          <a class="btn" data-store="ios" href="#get">App Store</a>
+          <a class="btn" data-store="android" href="#get">Google Play</a>
+        </div>
+        <p class="soon" data-soon>Coming soon to the App Store and Google Play.</p>
       </div>
     </section>
   </main>
+
   <footer class="footer">
-    <div class="container">
+    <div class="wrap">
       <div class="footer-links">
-        <a href="index.html">Inicio</a>
-        <a href="privacy.html">Política de privacidad</a>
-        <a href="terms.html">Términos de uso</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+        <a href="es/" hreflang="es" lang="es">Español</a>
       </div>
-      <small>&copy; 2026 Bacter.io. Creado por Luis Angel Caballero Jardón.</small>
+      <p>App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC.</p>
+      <p>© 2026 Luis Angel Caballero Jardón · Bacter.io</p>
     </div>
   </footer>
+  <script src="js/site.js" defer></script>
 </body>
 </html>

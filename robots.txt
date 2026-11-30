@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://llcaballeroll.github.io/bacterio_web/sitemap.xml

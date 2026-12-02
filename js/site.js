@@ -1,9 +1,9 @@
 // Bacter.io: enlaces de tienda y aparición suave.
-// Cuando la app esté publicada, pega aquí los enlaces de las tiendas.
+// Publicada el 1 dic 2026.
 (function () {
   var URLS = {
-    ios: '',      // https://apps.apple.com/app/id0000000000
-    android: ''   // https://play.google.com/store/apps/details?id=com.luiscaballero.bacterio
+    ios: 'https://apps.apple.com/app/id6841092848',
+    android: 'https://play.google.com/store/apps/details?id=com.luiscaballero.bacterio'
   };
 
   var ua = navigator.userAgent || '';
